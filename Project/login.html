@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names,person,home,lock_open,search,menu" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            text-decoration: none;
+        }
+
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg, #00c6ff, #0072ff, #ff00cc, #333399);
+            background-size: 400% 400%;
+            animation: gradientMove 15s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+
+    <style type="text/tailwindcss">
+        input:focus {
+            outline: none;
+        }
+    </style>
+    <title>Login Form</title>
+</head>
+
+<body class="flex h-screen">
+    <div class="border w-3/4 max-w-md min-w-80 mx-auto my-auto border-gray-400 rounded-2xl p-8 font-inter bg-white ">
+        <div class="text-center text-2xl font-semibold">
+            Login Form
+        </div>
+        <section>
+            <!-- belom tau pake action apa method apa -->
+            <form action="##">
+                <!-- input email -->
+                <div>
+                    <label for="email">Email:</label>
+                    <div
+                        class="flex flex-row flex-nowrap border border-gray-400 rounded-md shadow-lg items-center mb-3  overflow-hidden">
+                        <span
+                            class="material-symbols-outlined text-gray-700 mx-1.5 justify-center align-middle">person</span>
+                        <input class="flex-2 ml-2 bg-transparent" type="email" name="email" id="email"
+                            placeholder="Type your email">
+                    </div>
+                </div>
+
+                <!-- input password -->
+                <div>
+                    <label for="password">Password:</label>
+                    <div
+                        class="flex flex-row flex-nowrap  border border-gray-400 rounded-md shadow-lg items-center mb-3 overflow-hidden">
+                        <span
+                            class="material-symbols-outlined text-gray-700 mx-1.5 justify-center align-middle">lock_open</span>
+                        <input type="password" name="password" id="password" placeholder="Type your password"
+                            class="flex-2 ml-2 bg-transparent">
+                    </div>
+                </div>
+
+                <!-- remember me, forgot password -->
+                <div class="flex flex-row justify-between items-center px-2 mb-2">
+                    <label for="remember" class="flex items-center text-center">
+                        <input type="checkbox" name="remember" id="remember">
+                        <span class="text-xs  text-gray-600 p-1">Remember Me?</span>
+                    </label>
+                    <a href="#" class="text-xs text-gray-600 hover:text-blue-600 p-1">Forgot Password?</a>
+                </div>
+
+                <!-- login -->
+                <div class="flex justify-center mb-1">
+                    <button
+                        class="w-full max-w-xs bg-blue-500 text-white rounded-xl p-2 pl-1 mt-1 font-semibold bg-gradient-to-r from-cyan-400 to-pink-500 hover:opacity-90 transition"
+                        type="submit">Login x</button>
+                </div>
+
+                <!-- register -->
+                <div class="flex flex-row justify-center text-gray-600 text-xs">
+                    <span class="p-1">Don't have an account? </span>
+                    <button class="px-2 hover:text-blue-600 p-1" type="submit">Register</button>
+                </div>
+            </form>
+
+        </section>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+git config --global user.email "afrizaldryandika@gmail.com"
+git init
+git remote add origin git@github.com:Lord-of-Melon/FrontEnd-S5.git
+
+git commit -m "commit"
+
+git push -u origin Lord
